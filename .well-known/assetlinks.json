@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.rhlshlt.expensetracker.dev",
+      "sha256_cert_fingerprints": [
+        "D8:5B:A7:3C:9B:65:A8:F8:D5:92:3D:23:D9:20:57:B3:09:34:A1:FA:2C:64:E6:4F:3C:CC:5D:E3:CF:36:73:AC"
+      ]
+    }
+  }
+]
