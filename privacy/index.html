@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Privacy policy - Expense Tracker</title>
+<title>Privacy policy - EvenUp</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header class="field">
-  <div class="band top"><a class="brand" href="/">Expense Tracker</a></div>
+  <div class="band top"><a class="brand" href="/">EvenUp</a></div>
   <div class="band">
     <div class="page">
       <h1>Privacy policy</h1>
       <p>Your entries belong to you. They are stored on your phone, and encrypted there before anything is sent. The people who run the app and its server cannot read them.</p>
-      <p class="soft">In force from 15 December 2026. It covers the Android app “Expense Tracker” and this website, both made by the GitHub user rhlshlt as a private, non-commercial project.</p>
+      <p class="soft">In force from 15 December 2026. It covers the Android app “EvenUp” and this website, both made by the GitHub user rhlshlt as a private, non-commercial project.</p>
     </div>
   </div>
 </header>
@@ -44,10 +44,13 @@
     <p>Backups go directly from your phone to your Drive. They do not pass through our server, and neither we nor Google can read them.</p>
     <p>The app's use of information received from Google follows the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noreferrer">Google API Services User Data Policy</a>, including its Limited Use requirements. It is used only for the features described here. It is never sold, used for advertising, or used to train artificial intelligence.</p>
 
+    <h2>Notifications</h2>
+    <p>When someone changes a group you share, our server asks Google's Firebase Cloud Messaging to wake your phone. That message contains only an identifier of the group, never what changed. Your phone then fetches the change and writes the notification itself. For this, we store an address that Firebase gives your phone, and Google learns an identifier of the app on your phone. Notifications can be turned off in Android's settings for the app.</p>
+
     <h2>Who else is involved</h2>
     <dl>
       <div><dt>Supabase</dt><dd>Hosts our server and database in Mumbai, India.</dd></div>
-      <div><dt>Google</dt><dd>Provides sign-in and, if you use it, your Google Drive.</dd></div>
+      <div><dt>Google</dt><dd>Provides sign-in, notifications through Firebase Cloud Messaging and, if you use it, your Google Drive.</dd></div>
       <div><dt>GitHub</dt><dd>Hosts this website and may log the IP addresses of visitors.</dd></div>
     </dl>
     <p>We do not share data with anyone else, unless the law requires it. The app contains no advertising and no usage statistics. This website uses no cookies.</p>
